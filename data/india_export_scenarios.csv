@@ -1,0 +1,11 @@
+state,route_id,cluster_name,annual_eu_export_kt,baseline_re_share,target_re_share,avoided_marginal_power_inr_kwh,open_access_wheeling_banking_inr_kwh,state_grid_ef_tco2_per_mwh
+Gujarat,steel_eaf_scrap,Hazira-Kutch Coastal EAF Cluster,380.0,0.3,0.85,5.45,2.25,0.684
+Gujarat,cement_ppc_slag,Saurashtra Port Blended Cement,620.0,0.3,0.85,5.2,2.25,0.684
+Odisha,steel_bf_bof,Kalinganagar Integrated BF-BOF,850.0,0.1,0.75,4.1,2.15,0.912
+Odisha,aluminum_coal_captive,Angul-Jharsuguda Smelter Belt,240.0,0.05,0.7,3.65,2.1,0.912
+Maharashtra,steel_eaf_scrap,Pune-Raigad Auto Grade Steel,310.0,0.25,0.85,6.2,2.65,0.742
+Maharashtra,cement_opc,Chandrapur-Mumbai Export Cement,410.0,0.15,0.8,5.95,2.65,0.742
+Tamil Nadu,steel_eaf_scrap,Salem-Chennai Specialty EAF,260.0,0.4,0.9,5.85,2.4,0.562
+Tamil Nadu,cement_ppc_slag,Ariyalur-Tuticorin Export Cement,540.0,0.35,0.9,5.6,2.4,0.562
+Jharkhand,steel_bf_bof,Jamshedpur-Bokaro Integrated Steel,720.0,0.08,0.75,4.35,2.2,0.945
+Jharkhand,aluminum_coal_captive,Muri-Ranchi Captive Smelter,145.0,0.05,0.7,3.85,2.15,0.945

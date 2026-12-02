@@ -1,0 +1,121 @@
+route_id,route_name,year,eu_ets_eur_per_t,cbam_tariff_eur_per_t,cbam_tariff_inr_per_t,tariff_pct_of_fob,post_cbam_ebitda_margin_pct
+steel_bf_bof,Steel (BF-BOF Integrated),2026,60.0,38.51,3465.84,6.21,7.79
+steel_bf_bof,Steel (BF-BOF Integrated),2026,85.0,59.14,5322.54,9.54,4.46
+steel_bf_bof,Steel (BF-BOF Integrated),2026,110.0,79.77,7179.24,12.87,1.13
+steel_bf_bof,Steel (BF-BOF Integrated),2026,140.0,104.53,9407.28,16.86,-2.86
+steel_bf_bof,Steel (BF-BOF Integrated),2028,60.0,43.16,3884.16,6.96,7.04
+steel_bf_bof,Steel (BF-BOF Integrated),2028,85.0,66.28,5964.96,10.69,3.31
+steel_bf_bof,Steel (BF-BOF Integrated),2028,110.0,89.4,8045.76,14.42,-0.42
+steel_bf_bof,Steel (BF-BOF Integrated),2028,140.0,117.14,10542.72,18.89,-4.89
+steel_bf_bof,Steel (BF-BOF Integrated),2030,60.0,67.02,6031.54,10.81,3.19
+steel_bf_bof,Steel (BF-BOF Integrated),2030,85.0,102.92,9262.72,16.6,-2.6
+steel_bf_bof,Steel (BF-BOF Integrated),2030,110.0,138.82,12493.9,22.39,-8.39
+steel_bf_bof,Steel (BF-BOF Integrated),2030,140.0,181.9,16371.31,29.34,-15.34
+steel_bf_bof,Steel (BF-BOF Integrated),2032,60.0,82.51,7425.94,13.31,0.69
+steel_bf_bof,Steel (BF-BOF Integrated),2032,85.0,126.71,11404.12,20.44,-6.44
+steel_bf_bof,Steel (BF-BOF Integrated),2032,110.0,170.91,15382.3,27.57,-13.57
+steel_bf_bof,Steel (BF-BOF Integrated),2032,140.0,223.96,20156.11,36.12,-22.12
+steel_bf_bof,Steel (BF-BOF Integrated),2034,60.0,98.93,8904.0,15.96,-1.96
+steel_bf_bof,Steel (BF-BOF Integrated),2034,85.0,151.93,13674.0,24.51,-10.51
+steel_bf_bof,Steel (BF-BOF Integrated),2034,110.0,204.93,18444.0,33.05,-19.05
+steel_bf_bof,Steel (BF-BOF Integrated),2034,140.0,268.53,24168.0,43.31,-29.31
+steel_eaf_scrap,Steel (EAF Scrap-Based),2026,60.0,24.71,2223.46,3.74,11.26
+steel_eaf_scrap,Steel (EAF Scrap-Based),2026,85.0,37.94,3414.6,5.75,9.25
+steel_eaf_scrap,Steel (EAF Scrap-Based),2026,110.0,51.17,4605.74,7.75,7.25
+steel_eaf_scrap,Steel (EAF Scrap-Based),2026,140.0,67.06,6035.1,10.16,4.84
+steel_eaf_scrap,Steel (EAF Scrap-Based),2028,60.0,25.7,2312.6,3.89,11.11
+steel_eaf_scrap,Steel (EAF Scrap-Based),2028,85.0,39.46,3551.5,5.98,9.02
+steel_eaf_scrap,Steel (EAF Scrap-Based),2028,110.0,53.23,4790.39,8.06,6.94
+steel_eaf_scrap,Steel (EAF Scrap-Based),2028,140.0,69.75,6277.07,10.57,4.43
+steel_eaf_scrap,Steel (EAF Scrap-Based),2030,60.0,30.78,2770.22,4.66,10.34
+steel_eaf_scrap,Steel (EAF Scrap-Based),2030,85.0,47.27,4254.26,7.16,7.84
+steel_eaf_scrap,Steel (EAF Scrap-Based),2030,110.0,63.76,5738.3,9.66,5.34
+steel_eaf_scrap,Steel (EAF Scrap-Based),2030,140.0,83.55,7519.16,12.66,2.34
+steel_eaf_scrap,Steel (EAF Scrap-Based),2032,60.0,34.08,3067.36,5.16,9.84
+steel_eaf_scrap,Steel (EAF Scrap-Based),2032,85.0,52.34,4710.6,7.93,7.07
+steel_eaf_scrap,Steel (EAF Scrap-Based),2032,110.0,70.6,6353.83,10.7,4.3
+steel_eaf_scrap,Steel (EAF Scrap-Based),2032,140.0,92.51,8325.7,14.02,0.98
+steel_eaf_scrap,Steel (EAF Scrap-Based),2034,60.0,37.58,3382.34,5.69,9.31
+steel_eaf_scrap,Steel (EAF Scrap-Based),2034,85.0,57.71,5194.31,8.74,6.26
+steel_eaf_scrap,Steel (EAF Scrap-Based),2034,110.0,77.85,7006.28,11.8,3.2
+steel_eaf_scrap,Steel (EAF Scrap-Based),2034,140.0,102.01,9180.65,15.46,-0.46
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2026,60.0,616.14,55452.6,26.22,-9.72
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2026,85.0,946.21,85159.35,40.26,-23.76
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2026,110.0,1276.29,114866.1,54.31,-37.81
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2026,140.0,1672.38,150514.2,71.17,-54.67
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2028,60.0,621.26,55913.76,26.44,-9.94
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2028,85.0,954.08,85867.56,40.6,-24.1
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2028,110.0,1286.9,115821.36,54.76,-38.26
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2028,140.0,1686.29,151765.92,71.76,-55.26
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2030,60.0,647.57,58281.05,27.56,-11.06
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2030,85.0,994.48,89503.04,42.32,-25.82
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2030,110.0,1341.39,120725.03,57.08,-40.58
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2030,140.0,1757.68,158191.42,74.79,-58.29
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2032,60.0,664.65,59818.25,28.28,-11.78
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2032,85.0,1020.71,91863.74,43.43,-26.93
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2032,110.0,1376.77,123909.23,58.59,-42.09
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2032,140.0,1804.04,162363.82,76.77,-60.27
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2034,60.0,682.75,61447.68,29.05,-12.55
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2034,85.0,1048.51,94366.08,44.62,-28.12
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2034,110.0,1414.27,127284.48,60.18,-43.68
+aluminum_coal_captive,Aluminum (Coal-Captive Smelting),2034,140.0,1853.18,166786.56,78.86,-62.36
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2026,60.0,98.36,8852.76,4.12,12.88
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2026,85.0,151.06,13595.31,6.32,10.68
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2026,110.0,203.75,18337.86,8.53,8.47
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2026,140.0,266.99,24028.92,11.17,5.83
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2028,60.0,103.49,9313.92,4.33,12.67
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2028,85.0,158.93,14303.52,6.65,10.35
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2028,110.0,214.37,19293.12,8.97,8.03
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2028,140.0,280.9,25280.64,11.75,5.25
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2030,60.0,129.79,11681.21,5.43,11.57
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2030,85.0,199.32,17939.0,8.34,8.66
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2030,110.0,268.85,24196.79,11.25,5.75
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2030,140.0,352.29,31706.14,14.74,2.26
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2032,60.0,146.87,13218.41,6.15,10.85
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2032,85.0,225.55,20299.7,9.44,7.56
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2032,110.0,304.23,27380.99,12.73,4.27
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2032,140.0,398.65,35878.54,16.68,0.32
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2034,60.0,164.98,14847.84,6.9,10.1
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2034,85.0,253.36,22802.04,10.6,6.4
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2034,110.0,341.74,30756.24,14.3,2.7
+aluminum_re_ppa,Aluminum (Renewable-PPA Smelting),2034,140.0,447.79,40301.28,18.74,-1.74
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2026,60.0,8.67,780.03,9.42,8.58
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2026,85.0,13.31,1197.9,14.47,3.53
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2026,110.0,17.95,1615.77,19.51,-1.51
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2026,140.0,23.52,2117.22,25.57,-7.57
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2028,60.0,11.09,998.32,12.06,5.94
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2028,85.0,17.03,1533.14,18.52,-0.52
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2028,110.0,22.98,2067.96,24.98,-6.98
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2028,140.0,30.11,2709.73,32.73,-14.73
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2030,60.0,23.54,2118.9,25.59,-7.59
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2030,85.0,36.16,3254.03,39.3,-21.3
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2030,110.0,48.77,4389.16,53.01,-35.01
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2030,140.0,63.9,5751.31,69.46,-51.46
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2032,60.0,31.63,2846.55,34.38,-16.38
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2032,85.0,48.57,4371.49,52.8,-34.8
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2032,110.0,65.52,5896.43,71.21,-53.21
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2032,140.0,85.85,7726.36,93.31,-75.31
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2034,60.0,40.2,3617.86,43.69,-25.69
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2034,85.0,61.73,5556.0,67.1,-49.1
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2034,110.0,83.27,7494.15,90.51,-72.51
+cement_opc,"Cement (OPC Clinker-Heavy, 92%)",2034,140.0,109.11,9819.91,118.6,-100.6
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2026,60.0,0.0,0.0,0.0,19.5
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2026,85.0,0.0,0.0,0.0,19.5
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2026,110.0,0.0,0.0,0.0,19.5
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2026,140.0,0.0,0.0,0.0,19.5
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2028,60.0,0.0,0.0,0.0,19.5
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2028,85.0,0.0,0.0,0.0,19.5
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2028,110.0,0.0,0.0,0.0,19.5
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2028,140.0,0.0,0.0,0.0,19.5
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2030,60.0,10.24,921.57,11.38,8.12
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2030,85.0,15.73,1415.27,17.47,2.03
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2030,110.0,21.21,1908.96,23.57,-4.07
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2030,140.0,27.79,2501.4,30.88,-11.38
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2032,60.0,18.32,1649.22,20.36,-0.86
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2032,85.0,28.14,2532.73,31.27,-11.77
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2032,110.0,37.96,3416.24,42.18,-22.68
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2032,140.0,49.74,4476.45,55.26,-35.76
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2034,60.0,26.89,2420.53,29.88,-10.38
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2034,85.0,41.3,3717.24,45.89,-26.39
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2034,110.0,55.71,5013.95,61.9,-42.4
+cement_ppc_slag,"Cement (Blended PPC / Slag, 62%)",2034,140.0,73.0,6570.0,81.11,-61.61

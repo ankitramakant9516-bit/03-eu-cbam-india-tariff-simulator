@@ -1,0 +1,11 @@
+state,cluster_name,commodity,route_id,annual_eu_export_kt,required_hybrid_re_mw,re_capex_inr_cr,cbam_2030_base_eur_per_t,cbam_2030_re_eur_per_t,cbam_2034_base_eur_per_t,cbam_2034_re_eur_per_t,annual_2034_cbam_saved_inr_cr,lifetime_15yr_cbam_saved_inr_cr,npv_11pct_inr_cr,power_only_irr_pct,ppa_decarbonization_irr_pct
+Maharashtra,Pune-Raigad Auto Grade Steel,Steel,steel_eaf_scrap,310.0,27.6,231.9,45.58,24.84,56.02,35.28,57.86,867.9,459.5,14.28,41.23
+Jharkhand,Jamshedpur-Bokaro Integrated Steel,Steel,steel_bf_bof,720.0,63.9,536.6,139.06,112.74,188.07,161.75,170.54,2558.1,1045.1,4.34,40.75
+Maharashtra,Chandrapur-Mumbai Export Cement,Cement,cement_opc,410.0,6.4,53.7,35.07,31.44,60.65,57.02,13.39,200.9,101.3,12.66,39.9
+Jharkhand,Muri-Ranchi Captive Smelter,Aluminum,aluminum_coal_captive,145.0,305.6,2566.7,994.48,359.45,1048.51,413.49,828.71,12430.6,4659.3,0.37,38.87
+Odisha,Kalinganagar Integrated BF-BOF,Steel,steel_bf_bof,850.0,73.2,614.6,137.04,112.4,186.05,161.41,188.5,2827.5,1101.9,2.65,38.55
+Odisha,Angul-Jharsuguda Smelter Belt,Aluminum,aluminum_coal_captive,240.0,505.8,4248.3,994.48,359.45,1048.51,413.49,1371.65,20574.8,7473.1,-1.13,38.07
+Gujarat,Hazira-Kutch Coastal EAF Cluster,Steel,steel_eaf_scrap,380.0,31.0,260.5,41.96,24.43,52.4,34.88,59.93,899.0,445.6,12.0,37.37
+Tamil Nadu,Salem-Chennai Specialty EAF,Steel,steel_eaf_scrap,260.0,19.3,162.1,35.36,22.27,45.81,32.72,30.63,459.5,244.5,13.64,34.48
+Gujarat,Saurashtra Port Blended Cement,Cement,cement_ppc_slag,620.0,7.4,62.1,14.95,12.39,40.53,37.97,14.29,168.6,63.6,10.31,23.58
+Tamil Nadu,Ariyalur-Tuticorin Export Cement,Cement,cement_ppc_slag,540.0,6.4,54.1,14.18,12.07,39.75,37.65,10.23,118.6,48.9,12.0,22.61
