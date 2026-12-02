@@ -92,7 +92,7 @@ def main() -> None:
                 labels={"cbam_tariff_eur_per_t": "CBAM Tariff (EUR / tonne)", "year": "Year"},
                 title=f"CBAM Tariff Trajectory ({state} Grid | ETS EUR {eu_ets:.0f}/t)",
             )
-            st.plotly_chart(fig_eur, use_container_width=True)
+            st.plotly_chart(fig_eur, width="stretch")
         with col_r:
             fig_fob = px.line(
                 traj,
@@ -103,7 +103,7 @@ def main() -> None:
                 labels={"tariff_pct_of_fob": "CBAM Tariff (% of FOB Price)", "year": "Year"},
                 title="Export Price Competitiveness Impact (% of FOB)",
             )
-            st.plotly_chart(fig_fob, use_container_width=True)
+            st.plotly_chart(fig_fob, width="stretch")
 
     with tab_states:
         scenarios_df = load_scenarios()
@@ -118,8 +118,8 @@ def main() -> None:
             labels={"ppa_decarbonization_irr_pct": "Hybrid RE Decarbonization IRR (%)", "cluster_name": "Industrial Cluster"},
             title="State-Wise Hybrid RE Captive PPA Decarbonization IRR (15-Yr Horizon)",
         )
-        st.plotly_chart(fig_irr, use_container_width=True)
-        st.dataframe(irr_df, use_container_width=True, hide_index=True)
+        st.plotly_chart(fig_irr, width="stretch")
+        st.dataframe(irr_df, width="stretch", hide_index=True)
 
 
 if __name__ == "__main__":
